@@ -50,11 +50,20 @@ Wait for `You>` before sending the next line. Use up to 1,024 UTF-8 bytes per qu
 Each reply ends with throughput and estimated memory use. This example comes from a four-core QEMU run.
 
 ```text
-You> 2+2=? Reply with only the number.
-LFM> 4 (p 1.66t/s, d 1.07t/s t 1.62t/s mem 1309MB)
 
-You> Add 3 to your previous answer. Reply with only the number.
-LFM> 7 (p 1.61t/s, d 1.06t/s t 1.58t/s mem 1310MB)
+You> hello
+LFM> Hi there! What can I help you with today? (p 18.64t/s, d 6.45t/s t 9.79t/s mem 1309MB)
+
+You> /capture
+CAM0: IMX708 detected on I2C6. PDAF low confidence. AF CDAF scanning. CDAF lens=821. Captured. Pending photos: 1
+
+You> can you see the photos?
+Encoding photo 1/1
+LFM> Yes, I can see the photo you shared. It shows a small succulent plant with pale green, plump leaves in a clear glass container, set against a dark background with some cables visible. (p 19.19t/s, d 6.39t/s t 11.66t/s mem 1315MB)
+
+You> How often should I water this plant?
+LFM> Succulents like this typically need water only when the soil is completely dry, usually about every 2–4 weeks depending on light and temperature. In the photo, the soil doesn't look dry, so it's probably not time to water yet. (p 18.70t/s, d 6.34t/s t 7.67t/s mem 1318MB)
+
 ```
 
 The prompt (`p`), decoding (`d`) and combined (`t`) rates measure new tokens per second. They exclude camera capture, vision encoding and the two closing tokens. `mem` includes both GGUF files, the kernel, stacks, static buffers and all active KV cache entries since the last reset, including closing tokens. It excludes firmware allocations and unused KV capacity. Each cached token adds 44 KiB. The total is rounded to the nearest MB (1,000,000 bytes).
