@@ -29,6 +29,13 @@ drivers/camera/. Third-party material retains its original copyright
 and license notices. See THIRD_PARTY.md for file-level attributions,
 upstream sources and additional references.
 
+The builded(combined) Raspberry Pi application
+    **The combined Raspberry Pi application is distributed under 
+    [GPL-2.0-only](drivers/camera/COPYING)** 
+    because the Pi build links the Linux-derived camera driver 
+    into the same program as the inference engine.
+    See THIRD_PARTY.md for more details.
+
 llm.asm
     Copyright (c) 2026 Alexey Fateev (alesha-pro)
     Portions of gguf_reader.py and unicode.h are adapted from llm.asm
