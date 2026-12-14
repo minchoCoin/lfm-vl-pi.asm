@@ -5,9 +5,7 @@ The [root MIT license](LICENSE) applies to project-authored material outside
 Raspberry Pi application use [GPL-2.0-only](drivers/camera/COPYING). See the
 [licensing overview](README.md#licensing) for the scope of each license.
 
-## llm.asm and llm-pi.asm
-
-The UART, startup, SMP, GGUF reader, Unicode classification and portions of the byte BPE and Q6_K code were adapted from the existing llm-pi.asm project in this workspace. The standalone tree has no dependency on that checkout.
+## llm.asm
 
 Parts of `gguf_reader.py` and the character ranges in `unicode.h` are adapted
 from [llm.asm](https://github.com/alesha-pro/llm.asm), specifically

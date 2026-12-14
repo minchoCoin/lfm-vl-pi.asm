@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 vlm_src contributors
+Copyright (c) 2026 Taehun Kim
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,34 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+------------------------------------------------------------------------
+License scope and third-party copyright notices
+------------------------------------------------------------------------
+
+The MIT License above covers project-authored material outside
+drivers/camera/. Third-party material retains its original copyright
+and license notices. See THIRD_PARTY.md for file-level attributions,
+upstream sources and additional references.
+
+llm.asm
+    Copyright (c) 2026 Alexey Fateev (alesha-pro)
+    Portions of gguf_reader.py and unicode.h are adapted from llm.asm
+    under the MIT License. See THIRD_PARTY.md for more details.
+
+Raspberry Pi Linux
+    Copyright (C) 2020, 2021, 2022 Raspberry Pi Ltd
+    The camera driver includes material adapted from the Linux IMX708
+    and RP1 CFE drivers. The drivers/camera/ subtree and the combined
+    Raspberry Pi application are licensed under GPL-2.0-only.
+    See drivers/camera/COPYING and the notices in the source files.
+
+llama.cpp
+    Copyright (c) 2023-2026 The ggml authors
+    This project consulted llama.cpp as a reference. Its MIT license
+    and copyright notice are in licenses/llama.cpp-MIT.txt.
+
+Liquid AI
+    The separately downloaded LFM3-VL-2B weights and vision projector
+    are covered by the LFM Open License v1.0 from Liquid AI, Inc.
+    See licenses/LFM-1.0.txt. The source release excludes these files.
